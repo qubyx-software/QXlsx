@@ -138,7 +138,7 @@ set(QXLSX_PUBLIC_HEADERS
     header/xlsxworksheet.h
 )
 
-add_library(QXlsx
+add_library(QXlsx STATIC
     ${SRC_FILES}
     ${QXLSX_PUBLIC_HEADERS}
 )

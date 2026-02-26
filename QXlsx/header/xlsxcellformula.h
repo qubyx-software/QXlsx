@@ -17,7 +17,7 @@ class CellRange;
 class Worksheet;
 class WorksheetPrivate;
 
-class QXLSX_EXPORT CellFormula
+class  CellFormula
 {
 public:
     enum FormulaType { NormalType, ArrayType, DataTableType, SharedType };
